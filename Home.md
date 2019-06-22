@@ -1,4 +1,4 @@
 | Chat App | PyPI | Repository |
 ----|----|----
-| Slack | [slackclient](https://pypi.org/project/slackclient/) |
-| Hipchat | [hypchat](https://pypi.org/project/hypchat/) |
+| Slack | [slackclient](https://pypi.org/project/slackclient/) | [slackapi/python-slackclient](https://github.com/slackapi/python-slackclient) |
+| Hipchat | [hypchat](https://pypi.org/project/hypchat/) | [RidersDiscountCom/HypChat](https://github.com/RidersDiscountCom/HypChat) |
