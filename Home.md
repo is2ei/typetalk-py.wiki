@@ -7,6 +7,7 @@
 | Mattermost | [mattermostdriver](https://pypi.org/project/mattermostdriver/) | [Vaelor/python-mattermost-driver](https://github.com/Vaelor/python-mattermost-driver) |
 | Campfire | [pyfire](https://pypi.org/project/pyfire/) | [mariano/pyfire](https://github.com/mariano/pyfire) |
 
+- [AIOHTTP](https://docs.aiohttp.org/en/stable/)
 - [pytest](https://docs.pytest.org/en/latest/)
 - [Self-Documented Makefile](https://marmelab.com/blog/2016/02/29/auto-documented-makefile.html)
 - [Packaging Python Projects](https://packaging.python.org/tutorials/packaging-projects/)
