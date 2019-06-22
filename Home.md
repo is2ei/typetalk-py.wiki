@@ -1,0 +1,2 @@
+- [slackclient](https://pypi.org/project/slackclient/)
+- [hypchat](https://pypi.org/project/hypchat/)
