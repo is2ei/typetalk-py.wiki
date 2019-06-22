@@ -7,5 +7,6 @@
 | Discord | [discord.py](https://pypi.org/project/discord.py/) | [Rapptz/discord.py](https://github.com/Rapptz/discord.py) |
 | Campfire | [pyfire](https://pypi.org/project/pyfire/) | [mariano/pyfire](https://github.com/mariano/pyfire) |
 
+- [Self-Documented Makefile](https://marmelab.com/blog/2016/02/29/auto-documented-makefile.html)
 - [Packaging Python Projects](https://packaging.python.org/tutorials/packaging-projects/)
 - [Pythonで作成したライブラリを、PyPIに公開/アップロードする](https://qiita.com/icoxfog417/items/edba14600323df6bf5e0)
