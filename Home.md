@@ -3,4 +3,4 @@
 | Slack | [slackclient](https://pypi.org/project/slackclient/) | [slackapi/python-slackclient](https://github.com/slackapi/python-slackclient) |
 | Hipchat | [hypchat](https://pypi.org/project/hypchat/) | [RidersDiscountCom/HypChat](https://github.com/RidersDiscountCom/HypChat) |
 | Telegram | [telegram](https://pypi.org/project/telegram/#description) | N/A |
-| 
+| Mattermost | [mattermostdriver](https://pypi.org/project/mattermostdriver/) | [Vaelor/python-mattermost-driver](https://github.com/Vaelor/python-mattermost-driver) |
