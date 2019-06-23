@@ -7,6 +7,8 @@
 | Mattermost | [mattermostdriver](https://pypi.org/project/mattermostdriver/) | [Vaelor/python-mattermost-driver](https://github.com/Vaelor/python-mattermost-driver) |
 | Campfire | [pyfire](https://pypi.org/project/pyfire/) | [mariano/pyfire](https://github.com/mariano/pyfire) |
 
+- [asyncio — Asynchronous I/O](https://docs.python.org/3/library/asyncio.html)
+- [Async IO in Python: A Complete Walkthrough](https://realpython.com/async-io-python/)
 - [AIOHTTP](https://docs.aiohttp.org/en/stable/)
 - [pytest](https://docs.pytest.org/en/latest/)
 - [Self-Documented Makefile](https://marmelab.com/blog/2016/02/29/auto-documented-makefile.html)
